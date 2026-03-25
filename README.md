@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Posts App
 
-## Getting Started
+Aplicação desenvolvida para praticar e consolidar conceitos do Next.js, explorando recursos como Server Components, rotas dinâmicas, middleware e Suspense.
 
-First, run the development server:
+## 📌 Sobre o projeto
 
+Este projeto consiste em uma aplicação de posts onde é possível visualizar uma lista de conteúdos e acessar seus detalhes individualmente.
+
+A aplicação consome dados de uma API externa e utiliza recursos modernos do Next.js para otimizar performance e experiência do usuário.
+
+## 🔥 Funcionalidades
+
+- Listagem de posts
+- Visualização de post individual
+- Navegação entre páginas
+- Renderização no servidor (SSR)
+- Loading com Suspense
+- Proteção de rotas com Middleware
+- Exibição de dados da API 
+
+## 🧠 Aprendizados
+
+Neste projeto, pratiquei:
+
+- Uso do App Router do Next.js
+- Server Components vs Client Components
+- Fetch de dados no servidor (SSR)
+- Criação de rotas dinâmicas (/posts/[id])
+- Implementação de Middleware para controle de acesso
+- Uso de Suspense para estados de carregamento
+- Estruturação de projetos escaláveis
+- Route Handlers
+
+## 🚀 Tecnologias utilizadas
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+## 🔌 Integração com API
+
+Os dados são consumidos da API pública:
+
+👉 https://dummyjson.com/posts
+
+A aplicação utiliza fetch no lado do servidor para buscar os dados de forma eficiente.
+
+## 🔒 Middleware
+
+Foi implementado um middleware para proteger a rota /dashboard.
+
+Caso o usuário não esteja autenticado, ele é redirecionado para a página inicial.
+
+## ⏳ Loading e Streaming
+
+O projeto utiliza Suspense para melhorar a experiência do usuário durante o carregamento dos dados, exibindo um fallback enquanto as informações são buscadas.
+
+## 🔗 API interna
+
+O projeto também conta com uma API interna utilizando Route Handlers do Next.js.
+
+Endpoint:
+GET api/info
+
+Retorna informações do desenvolvedor, como nome e redes sociais.
+
+## 📸 Preview
+
+![Posts](./public/posts.png)
+
+## ▶️ Como rodar o projeto
+
+1. Clone o repositório:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/goncalvesjv2/nextjs-posts-app.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Acesse a pasta
+```bash
+cd nextjs-posts-app
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Instale as dependências:
+```bash
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Execute o projeto:
+```bash
+npm run dev
+```
 
-## Learn More
+Acesse no navegador:
+```bash
+http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎯 Objetivo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto foi desenvolvido com foco em aprendizado, com o intuito de consolidar conhecimentos em Next.js e boas práticas no desenvolvimento front-end.
